@@ -1,0 +1,20 @@
+{
+  "cursor": {
+    "mode": "ADD_ANT"
+  },
+  "debug": {
+    "highlight_ant_cells": false,
+    "show_grid_overlay": false
+  },
+  "render": {
+    "ant_speed_cells_per_second": 6.0
+  },
+  "simulation": {
+    "paused": true,
+    "speed_index": 2
+  },
+  "world": {
+    "dirt_rows": 20,
+    "seed": null
+  }
+}

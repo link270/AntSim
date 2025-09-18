@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+ENV/
+env/
+
+# Pipenv/Python tooling
+*.egg-info/
+.eggs/
+.python-version
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.pyre/
+
+# Build artifacts
+dist/
+build/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs / temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Pygame assets cache (if any)
+*.mp3
+*.ogg
+*.wav
+
+# Node/npm extras (if ever used)
+node_modules/
